@@ -23,6 +23,6 @@ Feel free to connect if you’re interested in project management, Agile practic
 
 🤝🏻 Connect with Me
 
-- Email: 
+- Email: nitinvermadecoder@gmail.com
 - LinkedIn: https://linkedin.com/in/nitin-verma-59066030
 - Website/Portfolio: 
